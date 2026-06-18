@@ -1,18 +1,20 @@
-# Voice Assistant
+# BMI Calculator
 
 ## Description
-A simple Python assistant that responds to basic commands such as time, date, and greetings.
+A simple Python program that calculates Body Mass Index (BMI) using height and weight.
 
 ## Features
-- Displays current time
-- Displays current date
-- Greets the user
+- Takes height and weight as input
+- Calculates BMI
+- Displays BMI category
 
 ## Technologies Used
 - Python
 
 ## How to Run
-python voice_assistant.py
+1. Open terminal
+2. Run:
+   python bmi_calculator.py
 
 ## Author
 Viza Alluri Nitheesha Reddy
